@@ -4,35 +4,35 @@
   "baseline": "random_walk",
   "bandTarget": 0.8,
   "counts": {
-    "resolved": 1148,
+    "resolved": 1155,
     "open": 7,
     "void": 2,
-    "total": 1157
+    "total": 1164
   },
   "confidence": "ok",
   "direction": {
-    "meanBrierUp": 0.25025,
+    "meanBrierUp": 0.25024,
     "baselineBrier": 0.25,
-    "skillVsRandomWalk": -0.00025,
+    "skillVsRandomWalk": -0.00024,
     "accuracy": 0.475,
     "accuracyWilson95": [
       0.446,
       0.504
     ],
-    "observedUpRate": 0.489,
-    "calibrationError": 0.0337,
+    "observedUpRate": 0.486,
+    "calibrationError": 0.0331,
     "calibrationBins": [
       {
         "range": "45-50%",
-        "n": 614,
+        "n": 618,
         "predicted": 0.492,
-        "actual": 0.513
+        "actual": 0.51
       },
       {
         "range": "50-55%",
-        "n": 531,
+        "n": 534,
         "predicted": 0.509,
-        "actual": 0.461
+        "actual": 0.459
       },
       {
         "range": "55-60%",
@@ -44,52 +44,52 @@
   },
   "band": {
     "target": 0.8,
-    "coverageRate": 0.847,
+    "coverageRate": 0.842,
     "coverageWilson95": [
-      0.825,
-      0.866
+      0.819,
+      0.861
     ],
-    "pinball": 0.4837,
-    "pinballBaseline": 0.4884,
+    "pinball": 0.496,
+    "pinballBaseline": 0.5023,
     "beatsBaseline": true,
-    "baselineN": 1057,
-    "n": 1148
+    "baselineN": 1064,
+    "n": 1155
   },
   "byCoin": {
     "btc": {
-      "n": 165,
+      "n": 166,
       "confidence": "ok",
-      "coverageRate": 0.861
+      "coverageRate": 0.855
     },
     "eth": {
-      "n": 165,
+      "n": 166,
       "confidence": "ok",
-      "coverageRate": 0.885
+      "coverageRate": 0.88
     },
     "bnb": {
-      "n": 165,
+      "n": 166,
       "confidence": "ok",
-      "coverageRate": 0.848
+      "coverageRate": 0.843
     },
     "xrp": {
-      "n": 165,
+      "n": 166,
       "confidence": "ok",
-      "coverageRate": 0.83
+      "coverageRate": 0.825
     },
     "sol": {
-      "n": 165,
+      "n": 166,
       "confidence": "ok",
-      "coverageRate": 0.842
+      "coverageRate": 0.837
     },
     "trx": {
-      "n": 165,
+      "n": 166,
       "confidence": "ok",
-      "coverageRate": 0.861
+      "coverageRate": 0.855
     },
     "doge": {
-      "n": 158,
+      "n": 159,
       "confidence": "ok",
-      "coverageRate": 0.797
+      "coverageRate": 0.792
     }
   },
   "disclaimer": "Crypto 24h forecasts scored vs a random-walk baseline. Direction: lower Brier is better; skillVsRandomWalk = 0.25 - our Brier (positive = better than a coin flip; shown even when negative). Band: empirical coverage of the 80% interval (target 0.80). Analytics only, not advice. Per-coin claims need many more samples (majors are highly correlated) \u2014 read the aggregate."

@@ -3,15 +3,15 @@
   "modelVersion": "baseline-v1",
   "sampleNote": "Snapshot-scoped: calls are logged only for markets present in the top-volume snapshot at call time. This is NOT a random sample of all Polymarket markets; the Brier figures are 'snapshot-scoped' and must be read with that selection caveat.",
   "counts": {
-    "resolved": 38,
-    "pending": 20,
+    "resolved": 40,
+    "pending": 19,
     "void": 0,
-    "total": 58
+    "total": 59
   },
   "confidence": "ok",
-  "snapshotScopedModelBrier": 0.16098,
-  "snapshotScopedCrowdBrier": 0.16027,
-  "skillVsCrowd": -0.00071,
+  "snapshotScopedModelBrier": 0.15906,
+  "snapshotScopedCrowdBrier": 0.15663,
+  "skillVsCrowd": -0.00243,
   "calibration": [
     {
       "range": "0-20%",
@@ -27,9 +27,9 @@
     },
     {
       "range": "40-60%",
-      "n": 11,
-      "predicted": 0.504,
-      "actual": 0.455
+      "n": 12,
+      "predicted": 0.505,
+      "actual": 0.5
     },
     {
       "range": "60-80%",
@@ -39,8 +39,8 @@
     },
     {
       "range": "80-100%",
-      "n": 4,
-      "predicted": 0.839,
+      "n": 5,
+      "predicted": 0.852,
       "actual": 1.0
     }
   ],
@@ -55,7 +55,7 @@
       "beatsCrowdWilson95": null
     },
     "Iran": {
-      "n": 1,
+      "n": 2,
       "confidence": "none",
       "modelBrier": null,
       "crowdBrier": null,
@@ -226,6 +226,15 @@
       "beatsCrowdWilson95": null
     },
     "Fed": {
+      "n": 1,
+      "confidence": "none",
+      "modelBrier": null,
+      "crowdBrier": null,
+      "skillVsCrowd": null,
+      "beatsCrowdRate": null,
+      "beatsCrowdWilson95": null
+    },
+    "Bitcoin": {
       "n": 1,
       "confidence": "none",
       "modelBrier": null,
