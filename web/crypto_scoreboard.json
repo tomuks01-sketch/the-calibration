@@ -4,29 +4,29 @@
   "baseline": "random_walk",
   "bandTarget": 0.8,
   "counts": {
-    "resolved": 1155,
+    "resolved": 1161,
     "open": 14,
     "void": 2,
-    "total": 1171
+    "total": 1177
   },
   "confidence": "ok",
   "direction": {
-    "meanBrierUp": 0.25024,
+    "meanBrierUp": 0.25016,
     "baselineBrier": 0.25,
-    "skillVsRandomWalk": -0.00024,
-    "accuracy": 0.475,
+    "skillVsRandomWalk": -0.00016,
+    "accuracy": 0.478,
     "accuracyWilson95": [
-      0.446,
-      0.504
+      0.449,
+      0.507
     ],
-    "observedUpRate": 0.486,
-    "calibrationError": 0.0331,
+    "observedUpRate": 0.483,
+    "calibrationError": 0.0304,
     "calibrationBins": [
       {
         "range": "45-50%",
-        "n": 618,
+        "n": 624,
         "predicted": 0.492,
-        "actual": 0.51
+        "actual": 0.505
       },
       {
         "range": "50-55%",
@@ -44,47 +44,47 @@
   },
   "band": {
     "target": 0.8,
-    "coverageRate": 0.842,
+    "coverageRate": 0.837,
     "coverageWilson95": [
-      0.819,
-      0.861
+      0.815,
+      0.857
     ],
-    "pinball": 0.496,
-    "pinballBaseline": 0.5023,
+    "pinball": 0.5216,
+    "pinballBaseline": 0.5288,
     "beatsBaseline": true,
-    "baselineN": 1064,
-    "n": 1155
+    "baselineN": 1070,
+    "n": 1161
   },
   "byCoin": {
     "btc": {
-      "n": 166,
+      "n": 167,
       "confidence": "ok",
-      "coverageRate": 0.855
+      "coverageRate": 0.85
     },
     "eth": {
-      "n": 166,
+      "n": 167,
       "confidence": "ok",
-      "coverageRate": 0.88
+      "coverageRate": 0.874
     },
     "bnb": {
-      "n": 166,
+      "n": 167,
       "confidence": "ok",
-      "coverageRate": 0.843
+      "coverageRate": 0.838
     },
     "xrp": {
-      "n": 166,
+      "n": 167,
       "confidence": "ok",
-      "coverageRate": 0.825
+      "coverageRate": 0.82
     },
     "sol": {
-      "n": 166,
+      "n": 167,
       "confidence": "ok",
-      "coverageRate": 0.837
+      "coverageRate": 0.832
     },
     "trx": {
-      "n": 166,
+      "n": 167,
       "confidence": "ok",
-      "coverageRate": 0.855
+      "coverageRate": 0.85
     },
     "doge": {
       "n": 159,
