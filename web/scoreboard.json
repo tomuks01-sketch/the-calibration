@@ -3,15 +3,15 @@
   "modelVersion": "baseline-v1",
   "sampleNote": "Snapshot-scoped: calls are logged only for markets present in the top-volume snapshot at call time. This is NOT a random sample of all Polymarket markets; the Brier figures are 'snapshot-scoped' and must be read with that selection caveat.",
   "counts": {
-    "resolved": 42,
-    "pending": 22,
+    "resolved": 46,
+    "pending": 18,
     "void": 0,
     "total": 64
   },
   "confidence": "ok",
-  "snapshotScopedModelBrier": 0.16608,
-  "snapshotScopedCrowdBrier": 0.15939,
-  "skillVsCrowd": -0.00669,
+  "snapshotScopedModelBrier": 0.16948,
+  "snapshotScopedCrowdBrier": 0.16198,
+  "skillVsCrowd": -0.0075,
   "calibration": [
     {
       "range": "0-20%",
@@ -27,9 +27,9 @@
     },
     {
       "range": "40-60%",
-      "n": 12,
-      "predicted": 0.505,
-      "actual": 0.5
+      "n": 16,
+      "predicted": 0.516,
+      "actual": 0.625
     },
     {
       "range": "60-80%",
@@ -109,6 +109,15 @@
       "beatsCrowdWilson95": null
     },
     "Elections": {
+      "n": 1,
+      "confidence": "none",
+      "modelBrier": null,
+      "crowdBrier": null,
+      "skillVsCrowd": null,
+      "beatsCrowdRate": null,
+      "beatsCrowdWilson95": null
+    },
+    "World": {
       "n": 1,
       "confidence": "none",
       "modelBrier": null,
@@ -198,6 +207,15 @@
       "beatsCrowdRate": null,
       "beatsCrowdWilson95": null
     },
+    "Main Election": {
+      "n": 1,
+      "confidence": "none",
+      "modelBrier": null,
+      "crowdBrier": null,
+      "skillVsCrowd": null,
+      "beatsCrowdRate": null,
+      "beatsCrowdWilson95": null
+    },
     "MLS": {
       "n": 1,
       "confidence": "none",
@@ -227,6 +245,15 @@
     },
     "Fed": {
       "n": 1,
+      "confidence": "none",
+      "modelBrier": null,
+      "crowdBrier": null,
+      "skillVsCrowd": null,
+      "beatsCrowdRate": null,
+      "beatsCrowdWilson95": null
+    },
+    "Geopolitics": {
+      "n": 2,
       "confidence": "none",
       "modelBrier": null,
       "crowdBrier": null,
