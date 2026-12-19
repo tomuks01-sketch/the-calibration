@@ -3,15 +3,15 @@
   "modelVersion": "baseline-v1",
   "sampleNote": "Snapshot-scoped: calls are logged only for markets present in the top-volume snapshot at call time. This is NOT a random sample of all Polymarket markets; the Brier figures are 'snapshot-scoped' and must be read with that selection caveat.",
   "counts": {
-    "resolved": 46,
-    "pending": 21,
+    "resolved": 47,
+    "pending": 20,
     "void": 0,
     "total": 67
   },
   "confidence": "ok",
-  "snapshotScopedModelBrier": 0.16948,
-  "snapshotScopedCrowdBrier": 0.16198,
-  "skillVsCrowd": -0.0075,
+  "snapshotScopedModelBrier": 0.17582,
+  "snapshotScopedCrowdBrier": 0.16677,
+  "skillVsCrowd": -0.00905,
   "calibration": [
     {
       "range": "0-20%",
@@ -21,9 +21,9 @@
     },
     {
       "range": "20-40%",
-      "n": 15,
-      "predicted": 0.304,
-      "actual": 0.333
+      "n": 16,
+      "predicted": 0.305,
+      "actual": 0.375
     },
     {
       "range": "40-60%",
@@ -217,7 +217,7 @@
       "beatsCrowdWilson95": null
     },
     "MLS": {
-      "n": 1,
+      "n": 2,
       "confidence": "none",
       "modelBrier": null,
       "crowdBrier": null,
