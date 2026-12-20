@@ -4,23 +4,23 @@
   "baseline": "random_walk",
   "bandTarget": 0.8,
   "counts": {
-    "resolved": 1251,
+    "resolved": 1257,
     "open": 6,
     "void": 4,
-    "total": 1261
+    "total": 1267
   },
   "confidence": "ok",
   "direction": {
-    "meanBrierUp": 0.25059,
+    "meanBrierUp": 0.2506,
     "baselineBrier": 0.25,
-    "skillVsRandomWalk": -0.00059,
-    "accuracy": 0.472,
+    "skillVsRandomWalk": -0.0006,
+    "accuracy": 0.471,
     "accuracyWilson95": [
-      0.445,
-      0.5
+      0.443,
+      0.499
     ],
-    "observedUpRate": 0.492,
-    "calibrationError": 0.0365,
+    "observedUpRate": 0.491,
+    "calibrationError": 0.0379,
     "calibrationBins": [
       {
         "range": "45-50%",
@@ -30,9 +30,9 @@
       },
       {
         "range": "50-55%",
-        "n": 553,
+        "n": 559,
         "predicted": 0.509,
-        "actual": 0.461
+        "actual": 0.458
       },
       {
         "range": "55-60%",
@@ -46,43 +46,43 @@
     "target": 0.8,
     "coverageRate": 0.823,
     "coverageWilson95": [
-      0.8,
+      0.801,
       0.843
     ],
-    "pinball": 0.5597,
-    "pinballBaseline": 0.5638,
+    "pinball": 0.5588,
+    "pinballBaseline": 0.5634,
     "beatsBaseline": true,
-    "baselineN": 1160,
-    "n": 1251
+    "baselineN": 1166,
+    "n": 1257
   },
   "byCoin": {
     "btc": {
-      "n": 182,
+      "n": 183,
       "confidence": "ok",
-      "coverageRate": 0.83
+      "coverageRate": 0.831
     },
     "eth": {
-      "n": 182,
+      "n": 183,
       "confidence": "ok",
-      "coverageRate": 0.841
+      "coverageRate": 0.842
     },
     "bnb": {
-      "n": 182,
+      "n": 183,
       "confidence": "ok",
-      "coverageRate": 0.83
+      "coverageRate": 0.831
     },
     "xrp": {
-      "n": 182,
+      "n": 183,
       "confidence": "ok",
-      "coverageRate": 0.797
+      "coverageRate": 0.798
     },
     "sol": {
-      "n": 182,
+      "n": 183,
       "confidence": "ok",
-      "coverageRate": 0.813
+      "coverageRate": 0.814
     },
     "trx": {
-      "n": 182,
+      "n": 183,
       "confidence": "ok",
       "coverageRate": 0.852
     },
