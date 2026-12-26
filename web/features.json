@@ -1,14 +1,14 @@
 {
   "schemaVersion": "fs-v1",
   "weightsVersion": "w-v1",
-  "generatedAt": "2026-12-26T00:49:49.771231+00:00",
+  "generatedAt": "2026-12-26T06:56:01.617553+00:00",
   "records": [
     {
       "assetId": "30829",
       "kind": "PM_MULTI",
       "title": "Democratic Presidential Nominee 2028",
       "category": "United States",
-      "horizonDays": 683.2,
+      "horizonDays": 682.9,
       "crowd": {
         "prob": 0.2275,
         "spread": null,
@@ -58,9 +58,9 @@
       "kind": "PM_MULTI",
       "title": "Republican Presidential Nominee 2028",
       "category": "John McEntee",
-      "horizonDays": 683.2,
+      "horizonDays": 682.9,
       "crowd": {
-        "prob": 0.311,
+        "prob": 0.3095,
         "spread": null,
         "obImbalance": null,
         "tradeVelocity": null,
@@ -92,7 +92,7 @@
         "source": "snapshot-derived"
       },
       "composite": {
-        "prob": 0.311,
+        "prob": 0.3095,
         "coverage": 0.7778,
         "weightsVersion": "w-v1",
         "weightsCalibrated": false,
@@ -108,7 +108,7 @@
       "kind": "PM_MULTI",
       "title": "French Presidential Election Winner",
       "category": "French Election",
-      "horizonDays": 114.1,
+      "horizonDays": 113.9,
       "crowd": {
         "prob": 0.4995,
         "spread": null,
@@ -119,8 +119,8 @@
         "available": true
       },
       "baseline": {
-        "prob": 0.4855,
-        "gapVsCrowd": -0.014,
+        "prob": 0.4873,
+        "gapVsCrowd": -0.012,
         "signalQuality": "insufficient",
         "source": "model.py",
         "available": true
@@ -142,7 +142,7 @@
         "source": "snapshot-derived"
       },
       "composite": {
-        "prob": 0.4964,
+        "prob": 0.4968,
         "coverage": 1.0,
         "weightsVersion": "w-v1",
         "weightsCalibrated": false,
@@ -154,11 +154,61 @@
       }
     },
     {
+      "assetId": "89502",
+      "kind": "PM_MULTI",
+      "title": "What price will Bitcoin hit in 2026?",
+      "category": "Ends Dec 31",
+      "horizonDays": 5.9,
+      "crowd": {
+        "prob": 0.115,
+        "spread": null,
+        "obImbalance": null,
+        "tradeVelocity": null,
+        "volumeChange": null,
+        "source": "gamma-midpoint-proxy",
+        "available": true
+      },
+      "baseline": {
+        "prob": 0.136,
+        "gapVsCrowd": 0.021,
+        "signalQuality": "insufficient",
+        "source": "model.py",
+        "available": true
+      },
+      "regime": {
+        "descriptive": {
+          "available": false,
+          "source": null,
+          "timestamp": null
+        },
+        "adjustmentCandidate": {
+          "tilt": null,
+          "applied": false
+        }
+      },
+      "pressure": {
+        "available": false,
+        "class": "descriptive",
+        "source": "snapshot-derived"
+      },
+      "composite": {
+        "prob": 0.1194,
+        "coverage": 1.0,
+        "weightsVersion": "w-v1",
+        "weightsCalibrated": false,
+        "label": "uncalibrated prior",
+        "contributions": {
+          "baseline": 0.4,
+          "regime": 0.0
+        }
+      }
+    },
+    {
       "assetId": "659671",
       "kind": "PM_MULTI",
       "title": "UEFA Champions League: 2027 Champion",
       "category": "UCL",
-      "horizonDays": 176.1,
+      "horizonDays": 175.9,
       "crowd": {
         "prob": 0.225,
         "spread": null,
@@ -208,9 +258,9 @@
       "kind": "PM_MULTI",
       "title": "Will the US confirm that aliens exist by...?",
       "category": "Aliens",
-      "horizonDays": 371.2,
+      "horizonDays": 370.9,
       "crowd": {
-        "prob": 0.11,
+        "prob": 0.12,
         "spread": null,
         "obImbalance": null,
         "tradeVelocity": null,
@@ -242,8 +292,58 @@
         "source": "snapshot-derived"
       },
       "composite": {
-        "prob": 0.11,
+        "prob": 0.12,
         "coverage": 0.7778,
+        "weightsVersion": "w-v1",
+        "weightsCalibrated": false,
+        "label": "uncalibrated prior",
+        "contributions": {
+          "baseline": 0.0,
+          "regime": 0.0
+        }
+      }
+    },
+    {
+      "assetId": "202857",
+      "kind": "PM_MULTI",
+      "title": "Pro Football: 2027 Champion",
+      "category": "Sports",
+      "horizonDays": 95.9,
+      "crowd": {
+        "prob": 0.3005,
+        "spread": null,
+        "obImbalance": null,
+        "tradeVelocity": null,
+        "volumeChange": null,
+        "source": "gamma-midpoint-proxy",
+        "available": true
+      },
+      "baseline": {
+        "prob": 0.2991,
+        "gapVsCrowd": -0.001,
+        "signalQuality": "insufficient",
+        "source": "model.py",
+        "available": true
+      },
+      "regime": {
+        "descriptive": {
+          "available": false,
+          "source": null,
+          "timestamp": null
+        },
+        "adjustmentCandidate": {
+          "tilt": null,
+          "applied": false
+        }
+      },
+      "pressure": {
+        "available": false,
+        "class": "descriptive",
+        "source": "snapshot-derived"
+      },
+      "composite": {
+        "prob": 0.3002,
+        "coverage": 1.0,
         "weightsVersion": "w-v1",
         "weightsCalibrated": false,
         "label": "uncalibrated prior",
@@ -258,7 +358,7 @@
       "kind": "PM_MULTI",
       "title": "Kharg Island no longer under Iranian control by...?",
       "category": "Iran Regime",
-      "horizonDays": 6.2,
+      "horizonDays": 5.9,
       "crowd": {
         "prob": 0.0025,
         "spread": null,
@@ -308,7 +408,7 @@
       "kind": "PM_BINARY",
       "title": "Will Jesus Christ return before 2027?",
       "category": "Parent For Derivative",
-      "horizonDays": 6.2,
+      "horizonDays": 5.9,
       "crowd": {
         "prob": 0.0015,
         "spread": null,
@@ -358,7 +458,7 @@
       "kind": "PM_MULTI",
       "title": "How many Fed rate cuts in 2026?",
       "category": "Rewards 200, 4.5, 50 Deprec",
-      "horizonDays": 6.2,
+      "horizonDays": 5.9,
       "crowd": {
         "prob": 0.9975,
         "spread": null,
@@ -408,7 +508,7 @@
       "kind": "PM_MULTI",
       "title": "NBA: 2027 Champion",
       "category": "NBA Finals",
-      "horizonDays": 187.1,
+      "horizonDays": 186.9,
       "crowd": {
         "prob": 0.265,
         "spread": null,
@@ -458,9 +558,9 @@
       "kind": "PM_MULTI",
       "title": "Iran leader end of 2026?",
       "category": "Middle East",
-      "horizonDays": 6.2,
+      "horizonDays": 5.9,
       "crowd": {
-        "prob": 0.992,
+        "prob": 0.9935,
         "spread": null,
         "obImbalance": null,
         "tradeVelocity": null,
@@ -498,7 +598,7 @@
         "weightsCalibrated": false,
         "label": "uncalibrated prior",
         "contributions": {
-          "baseline": -0.2,
+          "baseline": -0.4,
           "regime": 0.0
         }
       }
@@ -508,7 +608,7 @@
       "kind": "PM_MULTI",
       "title": "Putin out as President of Russia by...?",
       "category": "putin",
-      "horizonDays": 187.1,
+      "horizonDays": 186.9,
       "crowd": {
         "prob": 0.075,
         "spread": null,
@@ -544,56 +644,6 @@
       "composite": {
         "prob": 0.075,
         "coverage": 1.0,
-        "weightsVersion": "w-v1",
-        "weightsCalibrated": false,
-        "label": "uncalibrated prior",
-        "contributions": {
-          "baseline": 0.0,
-          "regime": 0.0
-        }
-      }
-    },
-    {
-      "assetId": "255195",
-      "kind": "PM_MULTI",
-      "title": "Iran leadership change by...?",
-      "category": "Politics",
-      "horizonDays": 371.2,
-      "crowd": {
-        "prob": 0.285,
-        "spread": null,
-        "obImbalance": null,
-        "tradeVelocity": null,
-        "volumeChange": null,
-        "source": "gamma-midpoint-proxy",
-        "available": true
-      },
-      "baseline": {
-        "prob": null,
-        "gapVsCrowd": null,
-        "signalQuality": "insufficient",
-        "source": "model.py",
-        "available": false
-      },
-      "regime": {
-        "descriptive": {
-          "available": false,
-          "source": null,
-          "timestamp": null
-        },
-        "adjustmentCandidate": {
-          "tilt": null,
-          "applied": false
-        }
-      },
-      "pressure": {
-        "available": false,
-        "class": "descriptive",
-        "source": "snapshot-derived"
-      },
-      "composite": {
-        "prob": 0.285,
-        "coverage": 0.7778,
         "weightsVersion": "w-v1",
         "weightsCalibrated": false,
         "label": "uncalibrated prior",
@@ -608,9 +658,9 @@
       "kind": "PM_MULTI",
       "title": "New \"Stranger Things\" episode released by...? ",
       "category": "Culture",
-      "horizonDays": 96.1,
+      "horizonDays": 95.9,
       "crowd": {
-        "prob": 0.0175,
+        "prob": 0.0165,
         "spread": null,
         "obImbalance": null,
         "tradeVelocity": null,
@@ -642,13 +692,13 @@
         "source": "snapshot-derived"
       },
       "composite": {
-        "prob": 0.0175,
+        "prob": 0.0165,
         "coverage": 0.7778,
         "weightsVersion": "w-v1",
         "weightsCalibrated": false,
         "label": "uncalibrated prior",
         "contributions": {
-          "baseline": 0.0,
+          "baseline": -0.0,
           "regime": 0.0
         }
       }
@@ -658,7 +708,7 @@
       "kind": "PM_MULTI",
       "title": "EPL: 2027 Champion",
       "category": "EPL",
-      "horizonDays": 171.1,
+      "horizonDays": 170.9,
       "crowd": {
         "prob": 0.765,
         "spread": null,
@@ -669,8 +719,8 @@
         "available": true
       },
       "baseline": {
-        "prob": 0.765,
-        "gapVsCrowd": 0.0,
+        "prob": 0.7685,
+        "gapVsCrowd": 0.004,
         "signalQuality": "insufficient",
         "source": "model.py",
         "available": true
@@ -692,13 +742,13 @@
         "source": "snapshot-derived"
       },
       "composite": {
-        "prob": 0.765,
+        "prob": 0.7658,
         "coverage": 1.0,
         "weightsVersion": "w-v1",
         "weightsCalibrated": false,
         "label": "uncalibrated prior",
         "contributions": {
-          "baseline": 0.0,
+          "baseline": 0.1,
           "regime": 0.0
         }
       }
@@ -708,7 +758,7 @@
       "kind": "PM_MULTI",
       "title": "When will Bitcoin hit $150k?",
       "category": "Bitcoin",
-      "horizonDays": 6.2,
+      "horizonDays": 5.9,
       "crowd": {
         "prob": 0.095,
         "spread": null,
@@ -719,8 +769,8 @@
         "available": true
       },
       "baseline": {
-        "prob": 0.1029,
-        "gapVsCrowd": 0.008,
+        "prob": 0.1104,
+        "gapVsCrowd": 0.015,
         "signalQuality": "insufficient",
         "source": "model.py",
         "available": true
@@ -742,13 +792,13 @@
         "source": "snapshot-derived"
       },
       "composite": {
-        "prob": 0.0967,
+        "prob": 0.0982,
         "coverage": 1.0,
         "weightsVersion": "w-v1",
         "weightsCalibrated": false,
         "label": "uncalibrated prior",
         "contributions": {
-          "baseline": 0.2,
+          "baseline": 0.3,
           "regime": 0.0
         }
       }
@@ -758,7 +808,7 @@
       "kind": "PM_MULTI",
       "title": "Will Satoshi move any Bitcoin by...?",
       "category": "Crypto Culture",
-      "horizonDays": 371.2,
+      "horizonDays": 370.9,
       "crowd": {
         "prob": 0.245,
         "spread": null,
@@ -808,7 +858,7 @@
       "kind": "PM_MULTI",
       "title": "Fed Decision in January?",
       "category": "Fed",
-      "horizonDays": 33.2,
+      "horizonDays": 32.9,
       "crowd": {
         "prob": 0.885,
         "spread": null,
@@ -858,9 +908,9 @@
       "kind": "PM_MULTI",
       "title": "Will Reza Pahlavi enter Iran by...?",
       "category": "shah",
-      "horizonDays": 6.2,
+      "horizonDays": 5.9,
       "crowd": {
-        "prob": 0.003,
+        "prob": 0.0015,
         "spread": null,
         "obImbalance": null,
         "tradeVelocity": null,
@@ -898,7 +948,7 @@
         "weightsCalibrated": false,
         "label": "uncalibrated prior",
         "contributions": {
-          "baseline": 0.7,
+          "baseline": 0.9,
           "regime": 0.0
         }
       }
@@ -908,7 +958,7 @@
       "kind": "PM_BINARY",
       "title": "Xi Jinping out before 2027?",
       "category": "HFC",
-      "horizonDays": 6.2,
+      "horizonDays": 5.9,
       "crowd": {
         "prob": 0.0015,
         "spread": null,
@@ -958,7 +1008,7 @@
       "kind": "PM_BINARY",
       "title": "Hantavirus pandemic in 2026?",
       "category": "Pandemics",
-      "horizonDays": 6.2,
+      "horizonDays": 5.9,
       "crowd": {
         "prob": 0.002,
         "spread": null,
@@ -1004,13 +1054,13 @@
       }
     },
     {
-      "assetId": "48930",
+      "assetId": "86832",
       "kind": "PM_MULTI",
-      "title": "NATO x Russia military clash by...?",
-      "category": "NATO",
-      "horizonDays": 8.2,
+      "title": "Which companies will be acquired before 2027?",
+      "category": "Business",
+      "horizonDays": 5.9,
       "crowd": {
-        "prob": 0.048,
+        "prob": 0.03,
         "spread": null,
         "obImbalance": null,
         "tradeVelocity": null,
@@ -1042,7 +1092,7 @@
         "source": "snapshot-derived"
       },
       "composite": {
-        "prob": 0.048,
+        "prob": 0.03,
         "coverage": 0.7778,
         "weightsVersion": "w-v1",
         "weightsCalibrated": false,
@@ -1054,13 +1104,13 @@
       }
     },
     {
-      "assetId": "1488034",
+      "assetId": "48930",
       "kind": "PM_MULTI",
-      "title": "What price will Bitcoin hit in December?",
-      "category": "Ends Dec 31",
-      "horizonDays": 6.2,
+      "title": "NATO x Russia military clash by...?",
+      "category": "NATO",
+      "horizonDays": 7.9,
       "crowd": {
-        "prob": 0.475,
+        "prob": 0.055,
         "spread": null,
         "obImbalance": null,
         "tradeVelocity": null,
@@ -1069,8 +1119,8 @@
         "available": true
       },
       "baseline": {
-        "prob": 0.475,
-        "gapVsCrowd": 0.0,
+        "prob": 0.0459,
+        "gapVsCrowd": -0.009,
         "signalQuality": "insufficient",
         "source": "model.py",
         "available": true
@@ -1092,25 +1142,25 @@
         "source": "snapshot-derived"
       },
       "composite": {
-        "prob": 0.475,
+        "prob": 0.0528,
         "coverage": 1.0,
         "weightsVersion": "w-v1",
         "weightsCalibrated": false,
         "label": "uncalibrated prior",
         "contributions": {
-          "baseline": -0.0,
+          "baseline": -0.2,
           "regime": 0.0
         }
       }
     },
     {
-      "assetId": "79041",
+      "assetId": "42365",
       "kind": "PM_MULTI",
-      "title": "Largest Company end of December 2026?",
-      "category": "Economy",
-      "horizonDays": 6.2,
+      "title": "Will the U.S. invade Venezuela by...?",
+      "category": "Politics",
+      "horizonDays": 5.9,
       "crowd": {
-        "prob": 0.9925,
+        "prob": 0.002,
         "spread": null,
         "obImbalance": null,
         "tradeVelocity": null,
@@ -1142,63 +1192,13 @@
         "source": "snapshot-derived"
       },
       "composite": {
-        "prob": 0.99,
+        "prob": 0.01,
         "coverage": 0.7778,
         "weightsVersion": "w-v1",
         "weightsCalibrated": false,
         "label": "uncalibrated prior",
         "contributions": {
-          "baseline": -0.3,
-          "regime": 0.0
-        }
-      }
-    },
-    {
-      "assetId": "637442",
-      "kind": "PM_MULTI",
-      "title": "Next Prime Minister of Spain?",
-      "category": "Spain",
-      "horizonDays": -25.8,
-      "crowd": {
-        "prob": 0.983,
-        "spread": null,
-        "obImbalance": null,
-        "tradeVelocity": null,
-        "volumeChange": null,
-        "source": "gamma-midpoint-proxy",
-        "available": true
-      },
-      "baseline": {
-        "prob": null,
-        "gapVsCrowd": null,
-        "signalQuality": "insufficient",
-        "source": "model.py",
-        "available": false
-      },
-      "regime": {
-        "descriptive": {
-          "available": false,
-          "source": null,
-          "timestamp": null
-        },
-        "adjustmentCandidate": {
-          "tilt": null,
-          "applied": false
-        }
-      },
-      "pressure": {
-        "available": false,
-        "class": "descriptive",
-        "source": "snapshot-derived"
-      },
-      "composite": {
-        "prob": 0.983,
-        "coverage": 0.7778,
-        "weightsVersion": "w-v1",
-        "weightsCalibrated": false,
-        "label": "uncalibrated prior",
-        "contributions": {
-          "baseline": -0.0,
+          "baseline": 0.8,
           "regime": 0.0
         }
       }
@@ -1246,7 +1246,7 @@
         "class": "descriptive",
         "source": "snapshot-derived",
         "suddenMove": false,
-        "move24hPp": 1.0,
+        "move24hPp": -1.6,
         "overheated": false,
         "infoEventNear": false,
         "preResolutionVol": false
@@ -1296,7 +1296,7 @@
         "class": "descriptive",
         "source": "snapshot-derived",
         "suddenMove": false,
-        "move24hPp": 1.7,
+        "move24hPp": -0.9,
         "overheated": false,
         "infoEventNear": false,
         "preResolutionVol": false
@@ -1346,7 +1346,7 @@
         "class": "descriptive",
         "source": "snapshot-derived",
         "suddenMove": false,
-        "move24hPp": 0.8,
+        "move24hPp": -1.2,
         "overheated": false,
         "infoEventNear": false,
         "preResolutionVol": false
@@ -1396,7 +1396,7 @@
         "class": "descriptive",
         "source": "snapshot-derived",
         "suddenMove": false,
-        "move24hPp": 0.9,
+        "move24hPp": -1.8,
         "overheated": false,
         "infoEventNear": false,
         "preResolutionVol": false
@@ -1446,7 +1446,7 @@
         "class": "descriptive",
         "source": "snapshot-derived",
         "suddenMove": false,
-        "move24hPp": -0.1,
+        "move24hPp": -3.0,
         "overheated": false,
         "infoEventNear": false,
         "preResolutionVol": false
@@ -1491,7 +1491,7 @@
         "class": "descriptive",
         "source": "snapshot-derived",
         "suddenMove": false,
-        "move24hPp": 2.8,
+        "move24hPp": 2.0,
         "overheated": false,
         "infoEventNear": false,
         "preResolutionVol": false
@@ -1541,7 +1541,7 @@
         "class": "descriptive",
         "source": "snapshot-derived",
         "suddenMove": false,
-        "move24hPp": 0.1,
+        "move24hPp": 0.2,
         "overheated": false,
         "infoEventNear": false,
         "preResolutionVol": false
@@ -1586,7 +1586,7 @@
         "class": "descriptive",
         "source": "snapshot-derived",
         "suddenMove": false,
-        "move24hPp": -0.7,
+        "move24hPp": -2.1,
         "overheated": false,
         "infoEventNear": false,
         "preResolutionVol": false
@@ -1631,7 +1631,7 @@
         "class": "descriptive",
         "source": "snapshot-derived",
         "suddenMove": false,
-        "move24hPp": 0.1,
+        "move24hPp": -1.8,
         "overheated": false,
         "infoEventNear": false,
         "preResolutionVol": false
@@ -1676,7 +1676,7 @@
         "class": "descriptive",
         "source": "snapshot-derived",
         "suddenMove": false,
-        "move24hPp": 0.2,
+        "move24hPp": -0.0,
         "overheated": false,
         "infoEventNear": false,
         "preResolutionVol": false
