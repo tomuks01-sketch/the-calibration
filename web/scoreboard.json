@@ -3,39 +3,39 @@
   "modelVersion": "baseline-v1",
   "sampleNote": "Snapshot-scoped: calls are logged only for markets present in the top-volume snapshot at call time. This is NOT a random sample of all Polymarket markets; the Brier figures are 'snapshot-scoped' and must be read with that selection caveat.",
   "counts": {
-    "resolved": 50,
-    "pending": 19,
+    "resolved": 59,
+    "pending": 10,
     "void": 0,
     "total": 69
   },
   "confidence": "ok",
-  "snapshotScopedModelBrier": 0.17033,
-  "snapshotScopedCrowdBrier": 0.16334,
-  "skillVsCrowd": -0.00699,
+  "snapshotScopedModelBrier": 0.16865,
+  "snapshotScopedCrowdBrier": 0.16819,
+  "skillVsCrowd": -0.00046,
   "calibration": [
     {
       "range": "0-20%",
-      "n": 4,
-      "predicted": 0.143,
+      "n": 6,
+      "predicted": 0.147,
       "actual": 0.0
     },
     {
       "range": "20-40%",
-      "n": 17,
-      "predicted": 0.309,
-      "actual": 0.353
+      "n": 20,
+      "predicted": 0.3,
+      "actual": 0.3
     },
     {
       "range": "40-60%",
-      "n": 16,
-      "predicted": 0.516,
-      "actual": 0.625
+      "n": 18,
+      "predicted": 0.515,
+      "actual": 0.556
     },
     {
       "range": "60-80%",
-      "n": 8,
-      "predicted": 0.709,
-      "actual": 1.0
+      "n": 10,
+      "predicted": 0.707,
+      "actual": 0.9
     },
     {
       "range": "80-100%",
@@ -45,6 +45,15 @@
     }
   ],
   "byCategory": {
+    "Business": {
+      "n": 1,
+      "confidence": "none",
+      "modelBrier": null,
+      "crowdBrier": null,
+      "skillVsCrowd": null,
+      "beatsCrowdRate": null,
+      "beatsCrowdWilson95": null
+    },
     "Strait of Hormuz": {
       "n": 2,
       "confidence": "none",
@@ -55,7 +64,7 @@
       "beatsCrowdWilson95": null
     },
     "Iran": {
-      "n": 2,
+      "n": 3,
       "confidence": "none",
       "modelBrier": null,
       "crowdBrier": null,
@@ -92,6 +101,15 @@
     },
     "Economy": {
       "n": 1,
+      "confidence": "none",
+      "modelBrier": null,
+      "crowdBrier": null,
+      "skillVsCrowd": null,
+      "beatsCrowdRate": null,
+      "beatsCrowdWilson95": null
+    },
+    "Geopolitics": {
+      "n": 3,
       "confidence": "none",
       "modelBrier": null,
       "crowdBrier": null,
@@ -146,6 +164,15 @@
     },
     "IEM Cologne": {
       "n": 2,
+      "confidence": "none",
+      "modelBrier": null,
+      "crowdBrier": null,
+      "skillVsCrowd": null,
+      "beatsCrowdRate": null,
+      "beatsCrowdWilson95": null
+    },
+    "Mojtaba": {
+      "n": 1,
       "confidence": "none",
       "modelBrier": null,
       "crowdBrier": null,
@@ -252,6 +279,15 @@
       "beatsCrowdRate": null,
       "beatsCrowdWilson95": null
     },
+    "Crypto": {
+      "n": 1,
+      "confidence": "none",
+      "modelBrier": null,
+      "crowdBrier": null,
+      "skillVsCrowd": null,
+      "beatsCrowdRate": null,
+      "beatsCrowdWilson95": null
+    },
     "Awards": {
       "n": 2,
       "confidence": "none",
@@ -270,17 +306,8 @@
       "beatsCrowdRate": null,
       "beatsCrowdWilson95": null
     },
-    "Geopolitics": {
-      "n": 2,
-      "confidence": "none",
-      "modelBrier": null,
-      "crowdBrier": null,
-      "skillVsCrowd": null,
-      "beatsCrowdRate": null,
-      "beatsCrowdWilson95": null
-    },
     "Bitcoin": {
-      "n": 2,
+      "n": 3,
       "confidence": "none",
       "modelBrier": null,
       "crowdBrier": null,
@@ -289,7 +316,7 @@
       "beatsCrowdWilson95": null
     },
     "Ethereum": {
-      "n": 1,
+      "n": 4,
       "confidence": "none",
       "modelBrier": null,
       "crowdBrier": null,
